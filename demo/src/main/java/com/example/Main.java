@@ -5,8 +5,8 @@ public class Main {
     
         this.hoten="chua co ten";
         this.tuoi=0;
-    }
-    }
+    
+    
 
     }
     String hoten;
